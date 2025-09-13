@@ -1,0 +1,24 @@
+body{
+   text-align: center;
+   margin-top: 10%;
+   font-size: 40px;
+   background-color:rgb(219, 174, 219);
+   font-family: sans-serif;
+   
+}
+
+h1{
+    font-size: 60px;
+    background-image: url(./wallpapersden.com_lavender-field-at-starry-night_1920x1080.jpg);
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+}
+button{
+    font-size: 40px;
+    margin-bottom: 29px;
+    cursor: pointer;
+    /* text-shadow: 2px 2px rgb(17, 0, 255); */
+    /* background-color: blueviolet; */
+    background-image: url(./wallpapersden.com_lavender-field-at-starry-night_1920x1080.jpg);
+}
